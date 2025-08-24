@@ -7,6 +7,7 @@ import { SignedIn, UserButton } from "@clerk/nextjs";
 import DasboardBtn from "./DasboardBtn";
 
 export default function Navbar() {
+  
   return (
     <nav className="border-b">
       <div className="flex h-16 items-center px-4 container mx-auto">
